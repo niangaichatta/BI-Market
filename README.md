@@ -1,5 +1,6 @@
 # BI-Market
 Projet de marché local en AGL 
+
 1.1	CONTEXTE
 Le commerce de marché occupe une place essentielle dans la vie économique et sociale de la commune. Cependant, il repose encore majoritairement sur des méthodes traditionnelles qui limitent la visibilité des marchandes et compliquent l’accès aux produits pour certains clients, notamment en raison des contraintes de temps et de déplacement.
 Dans un contexte marqué par la montée en puissance du numérique et des services en ligne, ce projet vise à mettre en place une plateforme web e-commerce dédiée au commerce local. Cette plateforme permettra de mettre en relation les clients, les marchandes, les livreurs et les administrateurs, afin de faciliter l’achat, la gestion et la livraison des produits de marché.
