@@ -2,6 +2,7 @@
 Projet de marché local en AGL 
 
 1.1	CONTEXTE
+
 Le commerce de marché occupe une place essentielle dans la vie économique et sociale de la commune. Cependant, il repose encore majoritairement sur des méthodes traditionnelles qui limitent la visibilité des marchandes et compliquent l’accès aux produits pour certains clients, notamment en raison des contraintes de temps et de déplacement.
 Dans un contexte marqué par la montée en puissance du numérique et des services en ligne, ce projet vise à mettre en place une plateforme web e-commerce dédiée au commerce local. Cette plateforme permettra de mettre en relation les clients, les marchandes, les livreurs et les administrateurs, afin de faciliter l’achat, la gestion et la livraison des produits de marché.
 L’objectif est de proposer une solution simple, accessible et adaptée aux réalités locales, contribuant ainsi à la modernisation du commerce de proximité tout en créant de nouvelles opportunités économiques pour l’ensemble des acteurs impliqués.
