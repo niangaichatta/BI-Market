@@ -1,4 +1,4 @@
-Backend API – E-commerce Produits Locaux à Bingerville
+Backend API E-commerce Produits Locaux à Bingerville
 
 
 
