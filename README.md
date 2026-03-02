@@ -38,3 +38,6 @@ Gestion des dépendances : Maven
 Authentification : JWT (JSON Web Token)
 
 Format des données : JSON
+
+
+COLLABORATEUR: NIANG AICHATTA/ MOMINE AXEL MARC-ELIE / SOKORA GRACE KEREN /GNAGNE NOBA COLOMBE FELICIE/ N'GUESSAN AXEL DONOVAN
