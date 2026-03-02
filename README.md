@@ -1,5 +1,5 @@
 # BI-Market
-Projet de marché local en AGL 
+Projet de marché local en AGL
 
 1.1	CONTEXTE
 
