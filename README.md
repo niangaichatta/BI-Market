@@ -31,7 +31,7 @@ Technologies utilisées:
 
 Langage : Java / Spring Boot
 
-Base de données : MySQL / PostgreSQL
+Base de données : MySQL
 
 Gestion des dépendances : Maven
 
