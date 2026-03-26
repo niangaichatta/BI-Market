@@ -1,0 +1,373 @@
+/* inscription-vendeur.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.inscription-vendeur-page {
+    font-family: 'Inter', sans-serif;
+    background-color: #EEF3FA;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.vendeur-content {
+    flex: 1;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 60px 20px 80px 20px;
+    width: 100%;
+}
+
+/* Back button */
+.back-btn-vendeur {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    color: #0B2B5E;
+    text-decoration: none;
+    margin-bottom: 30px;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.back-btn-vendeur:hover {
+    background-color: #EDF2F7;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.back-btn-vendeur svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Header */
+.vendeur-header {
+    margin-bottom: 40px;
+}
+
+.vendeur-title {
+    color: #0B2B5E;
+    font-size: 34px;
+    font-weight: 900;
+    font-style: italic;
+    margin: 0 0 5px 0;
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+}
+
+.vendeur-subtitle {
+    color: #F47E20;
+    font-size: 14px;
+    font-weight: 700;
+    font-style: italic;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+/* Form */
+.vendeur-form {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.vendeur-form-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.vendeur-section-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #0B2B5E;
+}
+
+.vendeur-section-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.vendeur-section-title {
+    font-size: 16px;
+    font-weight: 800;
+    font-style: italic;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.vendeur-section-divider {
+    border: none;
+    border-top: 1px solid #E2E8F0;
+    margin: 0 0 10px 0;
+    width: 100%;
+}
+
+.vendeur-form-row.two-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.vendeur-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vendeur-form-group label,
+.vendeur-sub-label {
+    color: #8A9BB3;
+    font-size: 13px;
+    font-weight: 700;
+    font-style: italic;
+    text-transform: uppercase;
+}
+
+/* Inputs */
+.vendeur-input-with-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.vendeur-input-icon {
+    position: absolute;
+    left: 16px;
+    width: 18px;
+    height: 18px;
+    color: #A0AEC0;
+    pointer-events: none;
+}
+
+.vendeur-eye-icon {
+    position: absolute;
+    right: 16px;
+    width: 20px;
+    height: 20px;
+    color: #A0AEC0;
+    cursor: pointer;
+}
+
+.vendeur-input-with-icon input,
+.vendeur-select {
+    width: 100%;
+    background-color: #F8FAFC;
+    border: 1px solid transparent;
+    border-radius: 14px;
+    padding: 16px 16px 16px 45px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #4A5568;
+    outline: none;
+    font-family: inherit;
+    transition: border-color 0.2s;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.vendeur-input-with-icon input::placeholder {
+    color: #A0AEC0;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.vendeur-input-with-icon input:focus,
+.vendeur-select:focus {
+    border-color: #CBD5E1;
+}
+
+.vendeur-select {
+    cursor: pointer;
+    font-style: italic;
+    color: #0B2B5E;
+    font-weight: 700;
+}
+
+/* Textarea */
+.vendeur-textarea {
+    width: 100%;
+    background-color: #F8FAFC;
+    border: 1px solid transparent;
+    border-radius: 14px;
+    padding: 16px;
+    font-size: 15px;
+    font-weight: 500;
+    font-style: italic;
+    color: #A0AEC0;
+    outline: none;
+    font-family: inherit;
+    resize: vertical;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+.vendeur-textarea::placeholder {
+    color: #A0AEC0;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.vendeur-textarea:focus {
+    border-color: #CBD5E1;
+    color: #4A5568;
+}
+
+/* File upload */
+.vendeur-file-upload-box {
+    border: 2px dashed #E2E8F0;
+    border-radius: 20px;
+    padding: 35px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.vendeur-file-upload-box:hover {
+    background-color: #F8FAFC;
+    border-color: #CBD5E1;
+}
+
+.vendeur-upload-icon-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.vendeur-upload-icon {
+    width: 20px;
+    height: 20px;
+    color: #8A9BB3;
+}
+
+.vendeur-upload-title {
+    color: #0B2B5E;
+    font-size: 13px;
+    font-weight: 700;
+    font-style: italic;
+    margin: 0 0 6px 0;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.vendeur-upload-action {
+    color: #F47E20;
+    font-size: 13px;
+    font-weight: 700;
+    font-style: italic;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+/* Checkbox */
+.vendeur-square-checkbox {
+    width: 22px;
+    height: 22px;
+    border: 1.5px solid #CBD5E1;
+    border-radius: 4px;
+    appearance: none;
+    -webkit-appearance: none;
+    background-color: white;
+    cursor: pointer;
+    position: relative;
+    outline: none;
+    flex-shrink: 0;
+}
+
+.vendeur-square-checkbox:checked {
+    background-color: white;
+}
+
+.vendeur-square-checkbox:checked::after {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 3px;
+    width: 6px;
+    height: 12px;
+    border: solid #0B2B5E;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* Terms */
+.vendeur-terms-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.vendeur-terms-text {
+    color: #4A5568;
+    font-size: 14px;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 1.4;
+    cursor: pointer;
+}
+
+/* Error */
+.vendeur-error-text {
+    color: red;
+    font-size: 12px;
+}
+
+/* Submit */
+.vendeur-submit-btn {
+    background-color: #F47E20;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.2s, transform 0.1s;
+    font-family: inherit;
+    width: 100%;
+}
+
+.vendeur-submit-btn:hover {
+    background-color: #E06C10;
+}
+
+.vendeur-submit-btn:active {
+    transform: scale(0.98);
+}
+
+.vendeur-submit-text {
+    font-size: 18px;
+    font-weight: 800;
+    font-style: italic;
+}
+
+.vendeur-btn-arrow {
+    width: 22px;
+    height: 22px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .vendeur-form-row.two-cols {
+        grid-template-columns: 1fr;
+    }
+}

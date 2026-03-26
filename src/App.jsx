@@ -1,36 +1,26 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import Marche from "./pages/Marche";
+import Fruits from "./pages/Fruits";
+import APropos from "./pages/APropos";
+import Inscription from "./pages/inscription";
+import InscriptionLivreur from "./pages/inscription-livreur";
+import InscriptionClient from "./pages/inscription-client";
+import InscriptionVendeur from "./pages/inscription-vendeur";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>nmp
-          count is {count}
-        </button>
-        <p>
-          <p>coucouuu coco</p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/marche" element={<Marche />} />
+      <Route path="/marche/fruits" element={<Fruits />} />
+      <Route path="/apropos" element={<APropos />} />
+      <Route path="/inscription" element={<Inscription />} />
+      <Route path="/inscription/livreur" element={<InscriptionLivreur />} />
+      <Route path="/inscription/client" element={<InscriptionClient />} />
+      <Route path="/inscription/vendeur" element={<InscriptionVendeur />} />
+    </Routes>
+  );
 }
 
-export default App
+export default App;

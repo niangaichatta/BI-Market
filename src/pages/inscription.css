@@ -1,0 +1,148 @@
+.inscription-page {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    background-color: var(--bg-peach);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.inscription-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* Center content vertically */
+    padding: 80px 20px 100px;
+    z-index: 2;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.inscription-page .home-footer {
+    margin-top: auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.inscription-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.inscription-title {
+    font-size: 3rem;
+    font-weight: 900;
+    font-style: italic;
+    color: #0c182a;
+    margin: 0 0 10px 0;
+    letter-spacing: -1px;
+}
+
+.inscription-subtitle {
+    font-size: 0.95rem;
+    font-weight: 700;
+    font-style: italic;
+    color: #8da4be;
+    text-transform: uppercase;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.role-cards-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+    max-width: 550px;
+}
+
+.role-card {
+    display: flex;
+    align-items: center;
+    padding: 24px 30px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 28px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+.role-card:hover {
+    border-color: var(--primary-orange);
+    box-shadow: 0 10px 25px rgba(242, 130, 42, 0.1);
+    transform: translateY(-4px);
+}
+
+.role-icon-wrapper {
+    width: 64px;
+    height: 64px;
+    border-radius: 20px;
+    background-color: #f6f8fb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 30px;
+    transition: background-color 0.3s ease;
+}
+
+.role-card:hover .role-icon-wrapper {
+    background-color: #fff1e5;
+}
+
+.role-icon {
+    width: 28px;
+    height: 28px;
+    color: #0c182a;
+    transition: color 0.3s ease;
+}
+
+.role-card:hover .role-icon {
+    color: var(--primary-orange);
+}
+
+.role-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.role-name {
+    font-size: 1.3rem;
+    font-weight: 900;
+    font-style: italic;
+    color: #0c182a;
+    margin: 0 0 6px 0;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.role-card:hover .role-name {
+    color: var(--primary-orange);
+}
+
+.role-desc {
+    font-size: 0.95rem;
+    font-style: italic;
+    font-weight: 500;
+    color: #8da4be;
+    margin: 0;
+}
+
+.arrow-icon {
+    width: 24px;
+    height: 24px;
+    color: #cbd5e1;
+    margin-left: 15px;
+    transition: all 0.3s ease;
+}
+
+.role-card:hover .arrow-icon {
+    color: var(--primary-orange);
+    transform: translateX(5px);
+}
