@@ -22,7 +22,7 @@ public class AuthController {
     @Autowired private JwtUtil jwtUtil;
     @Autowired private PasswordEncoder passwordEncoder;
 
-    // ✅ Register Client
+    // Register Client
     @PostMapping("/register/client")
     public Map<String, String> registerClient(@RequestBody Client client) {
         client.setMotDePasse(passwordEncoder.encode(client.getMotDePasse()));
@@ -32,7 +32,7 @@ public class AuthController {
         return response;
     }
 
-    // ✅ Register Vendeur
+    // Register Vendeur
     @PostMapping("/register/vendeur")
     public Map<String, String> registerVendeur(@RequestBody Vendeur vendeur) {
         vendeur.setMotDePasse(passwordEncoder.encode(vendeur.getMotDePasse()));
@@ -42,7 +42,7 @@ public class AuthController {
         return response;
     }
 
-    // ✅ Register Livreur
+    // Register Livreur
     @PostMapping("/register/livreur")
     public Map<String, String> registerLivreur(@RequestBody Livreur livreur) {
         livreur.setMotDePasse(passwordEncoder.encode(livreur.getMotDePasse()));
@@ -52,7 +52,7 @@ public class AuthController {
         return response;
     }
 
-    // ✅ Register Administrateur
+    // Register Administrateur
     @PostMapping("/register/administrateur")
     public Map<String, String> registerAdministrateur(@RequestBody Administrateur administrateur) {
         administrateur.setMotDePasse(passwordEncoder.encode(administrateur.getMotDePasse()));
@@ -62,7 +62,7 @@ public class AuthController {
         return response;
     }
 
-    // ✅ Login universel
+    // Login universel
     @PostMapping("/login")
     public Map<String, String> login(@RequestBody Map<String, String> credentials) {
         String email = credentials.get("email");
