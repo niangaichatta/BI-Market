@@ -9,7 +9,6 @@ import java.util.List;
 import java.util.Optional;
 
 @Service
-
 public class ProduitService {
 
     @Autowired
@@ -28,12 +27,11 @@ public class ProduitService {
     }
 
     public Produit updateProduit(int id, Produit produit) {
-        produit.setIdProduit(id);
+        produit.setId(id);
         return produitRepository.save(produit);
     }
 
     public void deleteProduit(int id) {
         produitRepository.deleteById(id);
     }
-
 }

@@ -1,5 +1,6 @@
 package Groupe7.sa.model;
 import jakarta.persistence.*;
+import java.util.List;
 
 @Entity
 @Table(name = "administrateur")
@@ -12,6 +13,10 @@ public class Administrateur {
 
     private String email;
     private String motDePasse;
+
+    @OneToMany(cascade = CascadeType.ALL)
+    @JoinColumn(name = "administrateur_id")
+    private List<Client> clients;
 
     public Administrateur() {}
 

@@ -1,5 +1,5 @@
 package Groupe7.sa.model;
-
+import java.util.List;
 import jakarta.persistence.*;
 
 @Entity
@@ -16,6 +16,10 @@ public class Vendeur {
     private String email;
     private String motDePasse;
     private int contact;
+
+    @OneToMany(cascade = CascadeType.ALL)
+    @JoinColumn(name = "vendeur_id")
+    private List<Produit> produits;
 
     public Vendeur() {}
 
