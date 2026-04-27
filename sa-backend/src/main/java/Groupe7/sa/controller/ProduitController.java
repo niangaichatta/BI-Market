@@ -41,4 +41,9 @@ public class ProduitController {
     public void delete(@PathVariable int id) {
         produitService.deleteProduit(id);
     }
+
+    @GetMapping("/search")
+    public List<Produit> search(@RequestParam String nom) {
+        return produitService.rechercherParNom(nom);
+    }
 }

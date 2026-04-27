@@ -19,6 +19,9 @@ public class ProduitService {
     }
 
     public Optional<Produit> getProduitById(int id) {
+        if (!produitRepository.existsById(id)) {
+            throw new RuntimeException("Produit avec l'id " + id + " non trouvé");
+        }
         return produitRepository.findById(id);
     }
 
@@ -33,5 +36,9 @@ public class ProduitService {
 
     public void deleteProduit(int id) {
         produitRepository.deleteById(id);
+    }
+
+    public List<Produit> rechercherParNom(String nom) {
+        return produitRepository.findByNomContaining(nom);
     }
 }
