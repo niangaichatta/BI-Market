@@ -1,10 +1,11 @@
 package Groupe7.sa.model;
+
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import java.util.List;
 import jakarta.persistence.*;
 
 @Entity
 @Table(name = "vendeur")
-
 public class Vendeur {
 
     @Id
@@ -14,7 +15,10 @@ public class Vendeur {
     private String nom;
     private String prenom;
     private String email;
+
+    @JsonIgnore
     private String motDePasse;
+
     private int contact;
 
     @OneToMany(cascade = CascadeType.ALL)
@@ -41,4 +45,6 @@ public class Vendeur {
     public int getContact() { return contact; }
     public void setContact(int contact) { this.contact = contact; }
 
+    public List<Produit> getProduits() { return produits; }
+    public void setProduits(List<Produit> produits) { this.produits = produits; }
 }

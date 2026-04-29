@@ -1,9 +1,10 @@
 package Groupe7.sa.model;
+
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 
 @Entity
 @Table(name = "client")
-
 public class Client {
 
     @Id
@@ -13,7 +14,10 @@ public class Client {
     private String nom;
     private String prenom;
     private String email;
+
+    @JsonIgnore
     private String motDePasse;
+
     private String contact;
 
     public Client() {}
